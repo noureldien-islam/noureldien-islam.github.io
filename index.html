@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noureldien Islam portfolio</title>
+<meta name="claude:search" content="A one-page developer portfolio laid out like an exam answer sheet. It presents an exam-prep web app with paying students as the main case study, with four phone screenshots of the app, then smaller websites, the tools used and the kind of remote work wanted. Clean paper-white page with pencil-grey ink, a red marking-pen accent and filled answer bubbles.">
+<meta name="description" content="Noureldien Islam, a developer in Cairo who builds web products with Claude Code. Built and runs Magmo3, an exam-prep platform with paying students. Open to part-time remote contract work.">
+<meta property="og:title" content="Noureldien Islam: developer, builder of Magmo3">
+<meta property="og:description" content="I build web products with Claude Code. Magmo3: about 24,000 questions, 350 student accounts, real payments. Open to part-time remote contract work.">
+<meta property="og:image" content="https://noureldien-islam.github.io/img/magmo3-landing.jpg">
+<meta property="og:url" content="https://noureldien-islam.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141518);--paper:light-dark(#f4f4f1,#1c1d21);--ink:light-dark(#1b1c1f,#ecebe6);--soft:light-dark(#5b5d63,#a4a6ad);--line:light-dark(#d9d9d3,#34363c);--red:light-dark(#d1242f,#ff5a5f);--blue:light-dark(#1f3fb0,#7f9bff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue);text-underline-offset:3px}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);font-weight:700}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:700;margin-bottom:14px}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding:16px max(5vw,16px);border-bottom:1px solid var(--line);font-size:15px}
+nav b{font-family:Archivo,sans-serif;font-size:17px;margin-right:auto}
+nav a{color:var(--ink);text-decoration:none;padding:10px 0}
+nav a:hover{color:var(--red)}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end;margin-bottom:28px}
+.lead{font-size:18px;color:var(--soft);margin:0}
+.lead strong{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--red);color:var(--red)}.btn.main:hover{background:var(--red);color:#fff}
+.sheet{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:clamp(16px,3vw,32px);position:relative}
+.sheet-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:8px;font-size:14px;color:var(--soft)}
+.sheet-head span:first-child{font-family:Archivo,sans-serif;font-weight:700;font-size:18px;color:var(--ink)}
+.row{display:grid;grid-template-columns:2.2em minmax(0,1fr) auto;gap:14px;align-items:center;padding:11px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border-bottom:0}
+.num{font-family:Archivo,sans-serif;font-weight:600;color:var(--soft)}
+.row .what{font-size:15px}
+.row .val{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(20px,2.6vw,28px);white-space:nowrap;text-align:right}
+.bubbles{display:flex;gap:6px;justify-content:flex-end;margin-top:4px}
+.bubbles i{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--soft);display:block}
+.bubbles i.on{background:var(--ink);border-color:var(--ink)}
+.row.hl .val{color:var(--red)}.row.hl .bubbles i.on{background:var(--red);border-color:var(--red)}
+.note{position:absolute;right:clamp(16px,3vw,32px);bottom:-14px;background:var(--bg);border:1.5px solid var(--red);color:var(--red);font-size:13px;font-weight:600;padding:3px 10px;border-radius:4px;transform:rotate(-2deg)}
+.alt{background:var(--paper);border-block:1px solid var(--line)}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2.4vw,28px);margin:22px 0 0;padding:0;list-style:none}
+.shots figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.phone{border:6px solid var(--ink);border-radius:26px;overflow:hidden;background:var(--ink);aspect-ratio:600/1298}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.shots figcaption{font-size:15px;line-height:1.45}
+.shots figcaption b{display:block;font-family:Archivo,sans-serif;font-size:16px;margin-bottom:2px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px)}
+.built{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.built li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+.built li::before{content:"";position:absolute;left:0;top:17px;width:14px;height:14px;border-radius:50%;background:var(--ink)}
+.built b{display:block;font-weight:600}
+.built span{color:var(--soft);font-size:15px}
+.lesson{border-left:3px solid var(--red);padding:4px 0 4px 16px;margin-top:20px}
+.lesson p{margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:22px}
+.card{grid-column:span 2;border:1px solid var(--line);border-radius:8px;padding:18px;background:var(--bg);display:flex;flex-direction:column;gap:8px}
+.card:nth-child(-n+2){grid-column:span 3}
+.card .tag{font-size:13px;color:var(--soft)}
+.card p{font-size:15px;margin:0;flex:1}
+.card a{font-weight:600;font-size:15px;overflow-wrap:anywhere}
+.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.stack span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;background:var(--bg)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;padding:10px 0 10px 44px;position:relative;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:9px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-family:Archivo,sans-serif;font-weight:600;font-size:14px}
+footer{border-top:2px solid var(--ink)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;align-items:center}
+.small{font-size:13px;color:var(--soft)}
+.contact{display:flex;flex-direction:column;gap:2px}
+.contact a{font-weight:600;overflow-wrap:anywhere}
+@media(max-width:1100px){.shots{grid-template-columns:repeat(2,minmax(0,1fr));max-width:620px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card,.card:nth-child(-n+2){grid-column:auto}.card:last-child{grid-column:span 2}}
+@media(max-width:900px){.top,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.built,.grid{grid-template-columns:minmax(0,1fr)}.card:last-child{grid-column:auto}.row{grid-template-columns:1.6em minmax(0,1fr) auto;gap:10px}.bubbles{display:none}nav b{width:100%}}
+@media(prefers-reduced-motion:no-preference){.bubbles i.on{animation:fill .5s ease-out both}}
+@keyframes fill{from{transform:scale(.3);opacity:0}to{transform:none;opacity:1}}
+</style>
+</head>
+<body>
+<nav>
+  <b>Noureldien Islam</b>
+  <a href="#inside">Magmo3</a>
+  <a href="#work">Other work</a>
+  <a href="#how">How I work</a>
+  <a href="#hire">Hire me</a>
+</nav>
+
+<header class="band">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>I build and run real products, end to end, with Claude.</h1>
+      </div>
+      <div>
+        <p class="lead">I'm a developer in Cairo. My main project, <strong>Magmo3</strong>, is an exam-prep platform for Egyptian high-school students that people pay for. I built the product, the database, payments, the AI tutor and the marketing, and I run it every day.</p>
+        <div class="cta">
+          <a class="btn main" href="https://magmo3.com">See Magmo3 live</a>
+          <a class="btn" href="#hire">What I'm looking for</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="sheet" aria-label="Magmo3 in numbers">
+      <div class="sheet-head"><span>Magmo3, in numbers</span><span>Live data, December 2026</span></div>
+      <div id="rows"></div>
+      <div class="note">Built and run by one person</div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="inside">
+  <div class="wrap">
+    <h2>Inside Magmo3</h2>
+    <p>Real screens from the live app on a phone, where most students use it. The app is in Arabic; the captions explain each screen.</p>
+    <ul class="shots">
+      <li><figure><div class="phone"><img src="img/magmo3-landing.jpg" alt="Magmo3 home page in Arabic: a countdown of days to the first exam, the headline, a start-free button, 24,100+ questions and a predicted score of 285 out of 320" loading="lazy" width="600" height="1298"></div><figcaption><b>Home page</b>A countdown to the exam, a free start with no sign-up, and the student's predicted score out of 320.</figcaption></figure></li>
+      <li><figure><div class="phone"><img src="img/magmo3-bank.jpg" alt="A physics question in Arabic with four choices, a timer, a highlighter, cross-out and flag tools, and Hint and Ask Magmo3 buttons" loading="lazy" width="600" height="1298"></div><figcaption><b>Solving a question</b>Timer, highlighter, cross-out and flag tools, plus a hint and an AI tutor button on every question.</figcaption></figure></li>
+      <li><figure><div class="phone"><img src="img/magmo3-answered.jpg" alt="The same physics question answered correctly, the right choice in green and an explanation box below it" loading="lazy" width="600" height="1298"></div><figcaption><b>After answering</b>Right or wrong right away, with an explanation that follows the ministry textbook.</figcaption></figure></li>
+      <li><figure><div class="phone"><img src="img/magmo3-tests.jpg" alt="The exams page in Arabic: subject cards, a free full physics exam with a sign-up button, and a blurred locked exam marked Unlock with Premium" loading="lazy" width="600" height="1298"></div><figcaption><b>Full exams</b>Exams built like the real paper. The first is free; the rest unlock with Premium, checked by the server, not the page.</figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band alt" id="magmo3">
+  <div class="wrap two">
+    <div>
+      <h2>Magmo3: the full product, not just the site</h2>
+      <p>Egypt's final high-school exam (Thanaweya Amma) decides which university a student gets into. Practice material is scattered across expensive books and private lessons. Magmo3 puts the questions, a study plan and a tutor in one Arabic web app at a fraction of the cost.</p>
+      <p>The site is in Arabic and right-to-left, works well on cheap phones, and shows math and chemistry in the same notation as the textbooks.</p>
+      <div class="lesson">
+        <p><strong>What the numbers taught me.</strong> Paid ads brought plenty of sign-ups but almost no buyers. The students who paid had made a study plan and answered 60+ questions. So I moved the work toward getting students to that point, and I now set a written stop rule before spending on any ad test.</p>
+      </div>
+    </div>
+    <ul class="built" id="built"></ul>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Other work</h2>
+    <p>Sites and tools for companies in Egypt, plus one tool I use every day. All built by me, and all live except one preview.</p>
+    <div class="grid" id="cards"></div>
+  </div>
+</section>
+
+<section class="band alt" id="how">
+  <div class="wrap two">
+    <div>
+      <h2>How I work with Claude</h2>
+      <p>Claude Code is my main tool. I use it to move fast, but I own the decisions and I check the result: I can explain how every part of Magmo3 works, from login to payments to data rules.</p>
+      <div class="stack" id="stack"></div>
+    </div>
+    <ol class="steps">
+      <li><strong>Check how it really works first.</strong> Before building a feature I look at the data and the real behaviour, not my guess.</li>
+      <li><strong>Ship small and live.</strong> Hundreds of numbered releases on Magmo3, each one tested in a real browser before it goes out.</li>
+      <li><strong>Measure with a separate check.</strong> I never judge a fix by the same filter that picked the problem.</li>
+      <li><strong>Protect users' data.</strong> Row-level security, write limits, input checks, and privacy opt-outs on analytics.</li>
+      <li><strong>Write things down.</strong> Every big decision and every experiment's stop rule goes in a log.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="hire">
+  <div class="wrap two">
+    <div>
+      <h2>What I'm looking for</h2>
+      <p>Remote contract or freelance work with a US team or founder: building or improving a web product, an internal tool, or an AI feature, using Claude.</p>
+      <p>I work best when I own a piece end to end and can talk directly with the people who use it. My afternoons and evenings in Cairo overlap with the US workday.</p>
+    </div>
+    <div>
+      <h3>Good first project</h3>
+      <p>A small, paid trial: one feature or tool, scoped to one or two weeks, so you can judge my work before anything bigger.</p>
+      <div class="cta"><a class="btn main" href="mailto:noureldienislam@gmail.com">Email me</a><a class="btn" href="https://wa.me/201007877308">WhatsApp</a><a class="btn" href="https://www.linkedin.com/in/noureldien-islam/">LinkedIn</a><a class="btn" href="https://github.com/noureldien-islam">GitHub</a><a class="btn" href="https://magmo3.com">Try Magmo3 yourself</a></div>
+      <p class="small" style="margin-top:10px">noureldienislam@gmail.com · WhatsApp +20 100 787 7308 · linkedin.com/in/noureldien-islam · github.com/noureldien-islam</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><b>Noureldien Ahmed Monir Islam</b><br><span class="small">Cairo, Egypt · works remotely</span></div>
+    <div class="contact"><span class="small">Email</span><a href="mailto:noureldienislam@gmail.com">noureldienislam@gmail.com</a><span class="small" style="margin-top:8px">WhatsApp</span><a href="https://wa.me/201007877308">+20 100 787 7308</a><span class="small" style="margin-top:8px">LinkedIn</span><a href="https://www.linkedin.com/in/noureldien-islam/">linkedin.com/in/noureldien-islam</a><span class="small" style="margin-top:8px">GitHub</span><a href="https://github.com/noureldien-islam">github.com/noureldien-islam</a></div>
+  </div>
+</footer>
+
+<script>
+{
+  const rows=[
+    ["Student accounts","350",5,true],
+    ["Paying students","7",2,false],
+    ["Practice questions in the bank","about 24,000",5,false],
+    ["Official ministry exam questions","524",3,false],
+    ["Physics questions with drawn figures","about 580",3,false],
+    ["Reviewed lesson cards for the AI tutor","204",4,false]
+  ];
+  const opts="ABCDE";
+  document.getElementById('rows').innerHTML=rows.map((r,i)=>`<div class="row${r[3]?' hl':''}"><span class="num">${i+1}</span><span class="what">${r[0]}</span><div><div class="val">${r[1]}</div><div class="bubbles" aria-hidden="true">${[...opts].map((_,k)=>`<i class="${k<r[2]?'on':''}" style="animation-delay:${(i*5+k)*40}ms"></i>`).join('')}</div></div></div>`).join('');
+
+  const built=[
+    ["Question bank","24k questions across 10+ subjects, sorted by textbook lesson, with a build pipeline that checks them"],
+    ["AI tutor and chat","Gemini models with a backup model, saved chats, voice questions and daily caps"],
+    ["Predicted score","An item-response model that estimates a student's final mark out of 320"],
+    ["Payments","Vodafone Cash and InstaPay receipts, checked automatically, approved from Telegram"],
+    ["Owner dashboard","Receipts, student timelines, messages, discounts and a change log"],
+    ["Teacher referral codes","Each teacher gets a code that tracks the students and payments they bring in"],
+    ["Figure engine","Draws physics diagrams from data, so picture questions stay sharp and editable"],
+    ["Marketing tools","Ad tracking, a posting agent for Instagram and Facebook, and promo films made in code"]
+  ];
+  document.getElementById('built').innerHTML=built.map(b=>`<li><b>${b[0]}</b><span>${b[1]}</span></li>`).join('');
+
+  const cards=[
+    ["The Wood Court","Wood-flooring company, since 1979","Company site built on Odoo: custom pages pushed through its API, then reworked so the staff can edit every image themselves.","https://www.thewoodcourt.com"],
+    ["Monzology","Creative, advertising and AI studio","Bilingual English and Arabic studio site with work, services, blog and careers pages.","https://www.monzology.com"],
+    ["KLEAT.EG","Football boot reseller","Catalog priced automatically from US store prices and the exchange rate, with an owner dashboard and money tab.","https://kleat-eg.pages.dev"],
+    ["Tally","My own habit tracker","Installable web app with sync across devices by code, on Cloudflare Pages and D1.","https://tally-ink.pages.dev"],
+    ["Sahwa","Charity in Giza","21-page Arabic site with large text for older visitors. Preview, not yet public.",""]
+  ];
+  document.getElementById('cards').innerHTML=cards.map(c=>`<div class="card"><h3>${c[0]}</h3><span class="tag">${c[1]}</span><p>${c[2]}</p>${c[3]?`<a href="${c[3]}">${c[3].replace('https://','')}</a>`:''}</div>`).join('');
+
+  const stack=["Claude Code","JavaScript","HTML and CSS","Python","SQL / Postgres","Supabase","Cloudflare Workers and Pages","Gemini API","Telegram bots","Meta ads and Pixel","Remotion and three.js","Arabic and RTL layout"];
+  document.getElementById('stack').innerHTML=stack.map(s=>`<span>${s}</span>`).join('');
+}
+</script>
+</body>
+</html>
