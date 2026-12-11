@@ -8,7 +8,12 @@
 <meta name="description" content="Noureldien Islam, a developer in Cairo who builds web products with Claude Code. Built and runs Magmo3, an exam-prep platform with paying students. Open to part-time remote contract work.">
 <meta property="og:title" content="Noureldien Islam: developer, builder of Magmo3">
 <meta property="og:description" content="I build web products with Claude Code. Magmo3: about 24,000 questions, 350 student accounts, real payments. Open to part-time remote contract work.">
-<meta property="og:image" content="https://noureldien-islam.github.io/img/magmo3-landing.jpg">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://noureldien-islam.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Noureldien Islam, developer in Cairo, with four phone screens from Magmo3">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://noureldien-islam.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -65,8 +70,7 @@ nav a:hover{color:var(--red)}
 .lesson{border-left:3px solid var(--red);padding:4px 0 4px 16px;margin-top:20px}
 .lesson p{margin:0 0 8px}
 .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:22px}
-.card{grid-column:span 2;border:1px solid var(--line);border-radius:8px;padding:18px;background:var(--bg);display:flex;flex-direction:column;gap:8px}
-.card:nth-child(-n+2){grid-column:span 3}
+.card{grid-column:span 3;border:1px solid var(--line);border-radius:8px;padding:18px;background:var(--bg);display:flex;flex-direction:column;gap:8px}
 .card .tag{font-size:13px;color:var(--soft)}
 .card p{font-size:15px;margin:0;flex:1}
 .card a{font-weight:600;font-size:15px;overflow-wrap:anywhere}
@@ -80,7 +84,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 .small{font-size:13px;color:var(--soft)}
 .contact{display:flex;flex-direction:column;gap:2px}
 .contact a{font-weight:600;overflow-wrap:anywhere}
-@media(max-width:1100px){.shots{grid-template-columns:repeat(2,minmax(0,1fr));max-width:620px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card,.card:nth-child(-n+2){grid-column:auto}.card:last-child{grid-column:span 2}}
+@media(max-width:1100px){.shots{grid-template-columns:repeat(2,minmax(0,1fr));max-width:620px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card,.card:nth-child(-n+2){grid-column:auto}}
 @media(max-width:900px){.top,.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.built,.grid{grid-template-columns:minmax(0,1fr)}.card:last-child{grid-column:auto}.row{grid-template-columns:1.6em minmax(0,1fr) auto;gap:10px}.bubbles{display:none}nav b{width:100%}}
 @media(prefers-reduced-motion:no-preference){.bubbles i.on{animation:fill .5s ease-out both}}
@@ -149,7 +153,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
 <section class="band" id="work">
   <div class="wrap">
     <h2>Other work</h2>
-    <p>Sites and tools for companies in Egypt, plus one tool I use every day. All built by me, and all live except one preview.</p>
+    <p>Sites and tools for companies in Egypt, plus one tool I use every day. All built by me, and all live.</p>
     <div class="grid" id="cards"></div>
   </div>
 </section>
@@ -175,7 +179,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
   <div class="wrap two">
     <div>
       <h2>What I'm looking for</h2>
-      <p>Remote contract or freelance work with a US team or founder: building or improving a web product, an internal tool, or an AI feature, using Claude.</p>
+      <p>Part-time remote contract or freelance work, about 15–20 hours a week, with a US team or founder: building or improving a web product, an internal tool, or an AI feature, using Claude.</p>
       <p>I work best when I own a piece end to end and can talk directly with the people who use it. My afternoons and evenings in Cairo overlap with the US workday.</p>
     </div>
     <div>
@@ -223,8 +227,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;
     ["The Wood Court","Wood-flooring company, since 1979","Company site built on Odoo: custom pages pushed through its API, then reworked so the staff can edit every image themselves.","https://www.thewoodcourt.com"],
     ["Monzology","Creative, advertising and AI studio","Bilingual English and Arabic studio site with work, services, blog and careers pages.","https://www.monzology.com"],
     ["KLEAT.EG","Football boot reseller","Catalog priced automatically from US store prices and the exchange rate, with an owner dashboard and money tab.","https://kleat-eg.pages.dev"],
-    ["Tally","My own habit tracker","Installable web app with sync across devices by code, on Cloudflare Pages and D1.","https://tally-ink.pages.dev"],
-    ["Sahwa","Charity in Giza","21-page Arabic site with large text for older visitors. Preview, not yet public.",""]
+    ["Tally","My own habit tracker","Installable web app with sync across devices by code, on Cloudflare Pages and D1.","https://tally-ink.pages.dev"]
   ];
   document.getElementById('cards').innerHTML=cards.map(c=>`<div class="card"><h3>${c[0]}</h3><span class="tag">${c[1]}</span><p>${c[2]}</p>${c[3]?`<a href="${c[3]}">${c[3].replace('https://','')}</a>`:''}</div>`).join('');
 
